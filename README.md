@@ -201,7 +201,8 @@ attendance(id, person_id → person, ts, session_key, method,
 
 桌面端负责打卡，名单和结果要跟 Web 后台对齐。
 
-> **说明**：Web 管理端（FastAPI + Vue 3）是同项目的另一半，当前未在本仓库内。
+> **说明**：Web 管理端（FastAPI + Vue 3）是同项目的另一半，代码在
+> [Stellarcc/face-web](https://github.com/Stellarcc/face-web)。本仓库只包含桌面侧，两端通过下面两条通道对接。
 > 本仓库的 `service/bridge_service.py` 是**完整的对接实现**——读取对方的 `students` 表、
 > 导出对方可直接导入的 `attendance.v1` 数据，两端表结构与字段语义都在代码和
 > [`docs/双端协同_v3.0_设计说明.md`](docs/双端协同_v3.0_设计说明.md) 里写明。
